@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ConnectBook - Contact Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="navbar">
+            <h2>📒 ConnectBook</h2>
+            <span>Your Personal Contact Manager</span>
+        </header>
+
+        <section class="hero">
+            <p class="tag">CONNECT · ORGANIZE · MANAGE</p>
+
+            <h1>All your contacts,<br>
+                <span>in one place.</span>
+            </h1>
+
+            <p>Keep your important connections organized and accessible.</p>
+        </section>
+
+        <section class="contact-form">
+
+            <h2>Add New Contact</h2>
+
+            <form id="contact-form">
+
+                <label for="contact-name">Full Name</label>
+                <input
+                    type="text"
+                    id="contact-name"
+                    placeholder="Enter full name"
+                    maxlength="80"
+                    required>
+
+                <label for="contact-phone">Phone Number</label>
+                <input
+                    type="tel"
+                    id="contact-phone"
+                    placeholder="Enter phone number"
+                    maxlength="15"
+                    required>
+
+                <label for="contact-email">Email Address</label>
+                <input
+                    type="email"
+                    id="contact-email"
+                    placeholder="Enter email address"
+                    maxlength="120"
+                    required>
+
+                <button type="submit" class="add-button">
+                    + Add Contact
+                </button>
+
+            </form>
+
+            <p id="message" role="status"></p>
+
+        </section>
+
+        <section class="contacts-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="tag">YOUR NETWORK</p>
+                    <h2>Saved Contacts</h2>
+                </div>
+
+                <span id="contact-count">0 Contacts</span>
+            </div>
+
+            <input
+                type="search"
+                id="search-input"
+                placeholder="Search contacts by name...">
+
+            <div id="contact-list" aria-live="polite">
+
+                <p class="empty-message">
+                    No contacts available. Add your first contact!
+                </p>
+
+            </div>
+
+        </section>
+
+ 
+    </main>
+
+</body>
+</html>
